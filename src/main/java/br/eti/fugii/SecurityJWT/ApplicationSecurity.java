@@ -86,6 +86,7 @@ public class ApplicationSecurity {
                 }
         ));
         http.addFilterBefore(jwtTokenFilter, UsernamePasswordAuthenticationFilter.class);
+        
         return http.build();
     }
 }

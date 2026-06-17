@@ -37,7 +37,7 @@ public class JwtTokenUtil {
         return Jwts.builder()
                 .subject(String.format("%s,%s", user.getId(), user.getEmail()))
                 .claim("roles", user.getRoles())
-                .issuer("ProfKGe")
+                .issuer("Fugii")
                 .issuedAt(new Date())
                 .expiration(new Date(System.currentTimeMillis() + EXPIRE_DURATION))
                 .signWith(secretKey)
